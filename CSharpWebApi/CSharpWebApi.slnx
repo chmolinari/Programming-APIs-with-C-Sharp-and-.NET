@@ -1,3 +1,5 @@
 <Solution>
     <Project Path="CSharpWebApi/CSharpWebApi.csproj"/>
+    <Project Path="DbContext/DbContext.csproj"/>
+    <Project Path="Model/Model.csproj"/>
 </Solution>
